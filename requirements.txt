@@ -1,0 +1,4 @@
+shapely>=2.0
+numpy>=1.24
+# Pillow is only required to regenerate the documentation screenshots.
+# Pillow>=10.0
